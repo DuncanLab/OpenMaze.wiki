@@ -34,4 +34,4 @@ Tutorials
 
 [Contributing]()
 
-[Contributors]()
+[Contributors](https://github.com/DuncanLab/OpenMaze/wiki/Contributors)
