@@ -1,0 +1,1 @@
+This page is dedicating to establishing a workflow for contributors who are interested in helping out with OpenMaze. 
