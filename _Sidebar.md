@@ -2,23 +2,23 @@
 
 **1 - Getting Started**
 
-[Set Up]()
+[Set Up](https://github.com/DuncanLab/OpenMaze/wiki/Set-Up)
 
 Tutorials 
 
-[The Experiment Configuration File]()
+[The Experiment Configuration File](https://duncanlab.github.io/OpenMazeSite-Release/html/tutorial.html#tut1)
 
-[Image Trials]()
+[Image Trials](https://duncanlab.github.io/OpenMazeSite-Release/html/tutorial.html#tut2)
 
-[3D Trial Design]()
+[3D Trial Design](https://duncanlab.github.io/OpenMazeSite-Release/html/tutorial.html#tut3)
 
-[Goal Objects]()
+[Goal Objects](https://duncanlab.github.io/OpenMazeSite-Release/html/tutorial.html#tut4)
 
-[Goal Classification and Quotas]()
+[Goal Classification and Quotas](https://duncanlab.github.io/OpenMazeSite-Release/html/tutorial.html#tut5)
 
-[Landmarks]()
+[Landmarks](https://duncanlab.github.io/OpenMazeSite-Release/html/tutorial.html#tut6)
 
-[Troubleshooting]()
+[Troubleshooting](https://duncanlab.github.io/OpenMazeSite-Release/html/tutorial.html#troubleshooting)
 
 **2 - How OpenMaze Works**
 
