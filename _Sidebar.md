@@ -22,7 +22,7 @@ Tutorials
 
 **2 - How OpenMaze Works**
 
-[Overarching Architecture]()
+[Architecture](https://github.com/DuncanLab/OpenMaze/wiki/Architecture)
 
 [Developer Onboarding]()
 
