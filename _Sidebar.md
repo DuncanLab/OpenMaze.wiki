@@ -20,6 +20,12 @@ Tutorials
 
 [Troubleshooting](https://duncanlab.github.io/OpenMazeSite-Release/html/tutorial.html#troubleshooting)
 
+OpenMaze Uses
+
+[Regular 3D environments]()
+
+[VR]()
+
 **2 - How OpenMaze Works**
 
 [Architecture](https://github.com/DuncanLab/OpenMaze/wiki/Architecture)
