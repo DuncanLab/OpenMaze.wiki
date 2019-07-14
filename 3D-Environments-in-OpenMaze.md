@@ -1,0 +1,1 @@
+This page details use cases on OpenMaze in its more standard - 3D and 2D - configuration.
