@@ -24,7 +24,7 @@ OpenMaze Uses
 
 [Regular 3D environments]()
 
-[VR]()
+[VR](https://github.com/DuncanLab/OpenMaze/wiki/OpenMaze-with-VR)
 
 **2 - How OpenMaze Works**
 
