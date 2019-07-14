@@ -1,4 +1,4 @@
-[Start Here](https://github.com/CanvetPublicationsLtd/wiki/wiki)
+[Start Here](https://github.com/DuncanLab/OpenMaze/wiki)
 
 **1 - Getting Started**
 
