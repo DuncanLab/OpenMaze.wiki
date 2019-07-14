@@ -22,7 +22,7 @@ Tutorials
 
 OpenMaze Uses
 
-[Regular 3D environments]()
+[Regular 3D environments](https://github.com/DuncanLab/OpenMaze/wiki/3D-Environments-in-OpenMaze)
 
 [VR](https://github.com/DuncanLab/OpenMaze/wiki/OpenMaze-with-VR)
 
