@@ -24,7 +24,7 @@ Tutorials
 
 [Architecture](https://github.com/DuncanLab/OpenMaze/wiki/Architecture)
 
-[Developer Onboarding]()
+[Developer Onboarding](https://github.com/DuncanLab/OpenMaze/wiki/Developer-Onboarding)
 
 **3 - Misc**
 
