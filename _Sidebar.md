@@ -20,12 +20,16 @@ Tutorials
 
 [Troubleshooting]()
 
-**2 - Science!**
+**2 - How OpenMaze Works**
+
+[Overarching Architecture]()
+
+[Developer Onboarding]()
+
+**3 - Misc**
+
+[Timing Library]()
 
 [Suggesting Improvements]()
 
 [Contributing]()
-
-**3 - Architecture**
-
-[How OpenMaze works]()
