@@ -32,6 +32,6 @@ Tutorials
 
 [Timing Library](https://github.com/DuncanLab/OpenMaze/wiki/Timing-Library)
 
-[Suggesting Improvements]()
+[Suggesting Improvements](https://github.com/DuncanLab/OpenMaze/wiki/Suggesting-Improvements)
 
 [Contributors](https://github.com/DuncanLab/OpenMaze/wiki/Contributors)
