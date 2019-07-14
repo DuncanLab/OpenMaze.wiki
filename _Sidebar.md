@@ -26,12 +26,12 @@ Tutorials
 
 [Developer Onboarding](https://github.com/DuncanLab/OpenMaze/wiki/Developer-Onboarding)
 
+[Contributing](https://github.com/DuncanLab/OpenMaze/wiki/Contributing)
+
 **3 - Misc**
 
 [Timing Library](https://github.com/DuncanLab/OpenMaze/wiki/Timing-Library)
 
 [Suggesting Improvements]()
-
-[Contributing]()
 
 [Contributors](https://github.com/DuncanLab/OpenMaze/wiki/Contributors)
