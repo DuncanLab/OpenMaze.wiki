@@ -6,8 +6,6 @@
 
 [**Cite OpenMaze**](https://openmaze.duncanlab.org/tutorials)
 
-[Timing Library](https://github.com/DuncanLab/OpenMaze/wiki/Timing-Library)
+[**Timing Library**](https://github.com/DuncanLab/OpenMaze/wiki/Timing-Library)
 
-[Suggesting Improvements](https://github.com/DuncanLab/OpenMaze/wiki/Suggesting-Improvements)
-
-[OpenMaze Team](https://github.com/DuncanLab/OpenMaze/wiki/Contributors)
+[**OpenMaze Team**](https://github.com/DuncanLab/OpenMaze/wiki/Contributors)
