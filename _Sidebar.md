@@ -10,4 +10,4 @@
 
 [Suggesting Improvements](https://github.com/DuncanLab/OpenMaze/wiki/Suggesting-Improvements)
 
-[Contributors](https://github.com/DuncanLab/OpenMaze/wiki/Contributors)
+[OpenMaze Team](https://github.com/DuncanLab/OpenMaze/wiki/Contributors)
