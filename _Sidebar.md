@@ -1,6 +1,6 @@
 [Start Here](https://github.com/DuncanLab/OpenMaze/wiki)
 
-**1 - Getting Started**
+[**OpenMaze Website**](https://openmaze.duncanlab.org)
 
 [Set Up](https://github.com/DuncanLab/OpenMaze/wiki/Set-Up)
 
